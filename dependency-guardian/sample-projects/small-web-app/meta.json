@@ -1,0 +1,38 @@
+{
+  "key": "small-web-app",
+  "title": "Sample A - Small web application",
+  "description": "Express API with dev tooling. Real npm package names and versions with a simplified, illustrative dependency tree (parsed from package-lock.json). Vulnerability scans query OSV.dev for the exact versions listed.",
+  "synthetic": false,
+  "scannable": true,
+  "files": [
+    "package.json",
+    "package-lock.json"
+  ],
+  "scenarios": [
+    {
+      "name": "A1 - debug fails (shared transitive)",
+      "failed": [
+        "debug@2.6.9"
+      ]
+    },
+    {
+      "name": "A2 - lodash fails (widely shared)",
+      "failed": [
+        "lodash"
+      ]
+    },
+    {
+      "name": "A3 - express and axios fail together",
+      "failed": [
+        "express",
+        "axios"
+      ]
+    },
+    {
+      "name": "A4 - jest fails (dev tooling only)",
+      "failed": [
+        "jest"
+      ]
+    }
+  ]
+}

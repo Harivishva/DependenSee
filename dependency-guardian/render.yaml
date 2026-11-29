@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: dependensee
+    runtime: python
+    region: oregon
+    plan: free
+    buildCommand: |
+      pip install -r backend/requirements.txt
+      cd frontend && npm ci && npm run build
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DEPENDENSEE_DATABASE_URL
+        value: sqlite:///./data/dependensee.db
+      - key: DEPENDENSEE_CORS_ORIGINS
+        value: '["https://dependensee.onrender.com"]'
+      - key: DEPENDENSEE_RATE_LIMIT_PER_MINUTE
+        value: "300"
+      - key: DEPENDENSEE_UPLOAD_RATE_LIMIT_PER_MINUTE
+        value: "20"
+    disk:
+      name: data
+      mountPath: /opt/render/project/src/backend/data
+      sizeGB: 1

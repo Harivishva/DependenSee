@@ -1,0 +1,37 @@
+{
+  "key": "problematic-network",
+  "title": "Sample C - Problematic dependency network",
+  "description": "Synthetic network with three circular dependency groups, a highly connected hub, diamond-shaped failure paths and isolated packages. Package names are fabricated.",
+  "synthetic": true,
+  "scannable": false,
+  "files": [
+    "problematic-network.dg-graph.json"
+  ],
+  "scenarios": [
+    {
+      "name": "C1 - core-hub fails",
+      "failed": [
+        "core-hub"
+      ]
+    },
+    {
+      "name": "C2 - image-codec fails (diamond)",
+      "failed": [
+        "image-codec"
+      ]
+    },
+    {
+      "name": "C3 - token-lib fails (inside a cycle)",
+      "failed": [
+        "token-lib"
+      ]
+    },
+    {
+      "name": "C4 - tls-wrapper and xml-parser fail",
+      "failed": [
+        "tls-wrapper",
+        "xml-parser"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "DependenSee",
+  "short_name": "DependenSee",
+  "description": "Software dependency intelligence, failure simulation and recovery analysis.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#15181d",
+  "theme_color": "#315eab",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,1787 @@
+{
+  "format": "dependensee-graph/1",
+  "name": "enterprise-suite",
+  "synthetic": true,
+  "description": "Synthetic enterprise application graph (fabricated package names).",
+  "root": "app:enterprise-suite",
+  "packages": [
+    {
+      "id": "app:enterprise-suite",
+      "name": "enterprise-suite",
+      "version": "7.3.0",
+      "ecosystem": "npm",
+      "kind": "application"
+    },
+    {
+      "id": "npm:ent-ui-shell@1.0.0",
+      "name": "ent-ui-shell",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-api-gateway@2.7.3",
+      "name": "ent-api-gateway",
+      "version": "2.7.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-auth-service@3.4.6",
+      "name": "ent-auth-service",
+      "version": "3.4.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-billing-service@4.1.0",
+      "name": "ent-billing-service",
+      "version": "4.1.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-inventory-service@1.8.3",
+      "name": "ent-inventory-service",
+      "version": "1.8.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-reporting-service@2.5.6",
+      "name": "ent-reporting-service",
+      "version": "2.5.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-notification-service@3.2.0",
+      "name": "ent-notification-service",
+      "version": "3.2.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-search-service@4.9.3",
+      "name": "ent-search-service",
+      "version": "4.9.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-admin-console@1.6.6",
+      "name": "ent-admin-console",
+      "version": "1.6.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-session-manager@2.3.0",
+      "name": "ent-session-manager",
+      "version": "2.3.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-payment-processor@3.0.3",
+      "name": "ent-payment-processor",
+      "version": "3.0.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-order-engine@4.7.6",
+      "name": "ent-order-engine",
+      "version": "4.7.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-catalog-sync@1.4.0",
+      "name": "ent-catalog-sync",
+      "version": "1.4.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-report-builder@2.1.3",
+      "name": "ent-report-builder",
+      "version": "2.1.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-email-dispatcher@3.8.6",
+      "name": "ent-email-dispatcher",
+      "version": "3.8.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-sms-dispatcher@4.5.0",
+      "name": "ent-sms-dispatcher",
+      "version": "4.5.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-index-writer@1.2.3",
+      "name": "ent-index-writer",
+      "version": "1.2.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-permission-engine@2.9.6",
+      "name": "ent-permission-engine",
+      "version": "2.9.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-audit-trail@3.6.0",
+      "name": "ent-audit-trail",
+      "version": "3.6.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-pricing-engine@4.3.3",
+      "name": "ent-pricing-engine",
+      "version": "4.3.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-tax-calculator@1.0.6",
+      "name": "ent-tax-calculator",
+      "version": "1.0.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-stock-tracker@2.7.0",
+      "name": "ent-stock-tracker",
+      "version": "2.7.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-template-renderer@3.4.3",
+      "name": "ent-template-renderer",
+      "version": "3.4.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-http-client@4.1.6",
+      "name": "ent-http-client",
+      "version": "4.1.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-http-server@1.8.0",
+      "name": "ent-http-server",
+      "version": "1.8.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-db-driver@2.5.3",
+      "name": "ent-db-driver",
+      "version": "2.5.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-orm-core@3.2.6",
+      "name": "ent-orm-core",
+      "version": "3.2.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-cache-client@4.9.0",
+      "name": "ent-cache-client",
+      "version": "4.9.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-queue-client@1.6.3",
+      "name": "ent-queue-client",
+      "version": "1.6.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-validation-core@2.3.6",
+      "name": "ent-validation-core",
+      "version": "2.3.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-serializer@3.0.0",
+      "name": "ent-serializer",
+      "version": "3.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-crypto-kit@4.7.3",
+      "name": "ent-crypto-kit",
+      "version": "4.7.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-i18n-core@1.4.6",
+      "name": "ent-i18n-core",
+      "version": "1.4.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-metrics-core@2.1.0",
+      "name": "ent-metrics-core",
+      "version": "2.1.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-tracing-core@3.8.3",
+      "name": "ent-tracing-core",
+      "version": "3.8.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-feature-flags@4.5.6",
+      "name": "ent-feature-flags",
+      "version": "4.5.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-retry-policy@1.2.0",
+      "name": "ent-retry-policy",
+      "version": "1.2.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-rate-limiter@2.9.3",
+      "name": "ent-rate-limiter",
+      "version": "2.9.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-scheduler@3.6.6",
+      "name": "ent-scheduler",
+      "version": "3.6.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-file-storage@4.3.0",
+      "name": "ent-file-storage",
+      "version": "4.3.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-pdf-writer@1.0.3",
+      "name": "ent-pdf-writer",
+      "version": "1.0.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-logger@2.7.6",
+      "name": "ent-logger",
+      "version": "2.7.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-config-loader@3.4.0",
+      "name": "ent-config-loader",
+      "version": "3.4.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-error-types@4.1.3",
+      "name": "ent-error-types",
+      "version": "4.1.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-id-generator@1.8.6",
+      "name": "ent-id-generator",
+      "version": "1.8.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-date-utils@2.5.0",
+      "name": "ent-date-utils",
+      "version": "2.5.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-string-utils@3.2.3",
+      "name": "ent-string-utils",
+      "version": "3.2.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-collection-utils@4.9.6",
+      "name": "ent-collection-utils",
+      "version": "4.9.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-env-detect@1.6.0",
+      "name": "ent-env-detect",
+      "version": "1.6.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-json-schema@2.3.3",
+      "name": "ent-json-schema",
+      "version": "2.3.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-event-bus@3.0.6",
+      "name": "ent-event-bus",
+      "version": "3.0.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-async-utils@4.7.0",
+      "name": "ent-async-utils",
+      "version": "4.7.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-buffer-utils@1.4.3",
+      "name": "ent-buffer-utils",
+      "version": "1.4.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-utf8-codec@2.1.6",
+      "name": "ent-utf8-codec",
+      "version": "2.1.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-base64-codec@3.8.0",
+      "name": "ent-base64-codec",
+      "version": "3.8.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-uuid-core@4.5.3",
+      "name": "ent-uuid-core",
+      "version": "4.5.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-semver-lite@1.2.6",
+      "name": "ent-semver-lite",
+      "version": "1.2.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-color-lite@2.9.0",
+      "name": "ent-color-lite",
+      "version": "2.9.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-tz-data@3.6.3",
+      "name": "ent-tz-data",
+      "version": "3.6.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-pad-left@4.3.6",
+      "name": "ent-pad-left",
+      "version": "4.3.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-is-plain-object@1.0.0",
+      "name": "ent-is-plain-object",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-deep-freeze@2.7.3",
+      "name": "ent-deep-freeze",
+      "version": "2.7.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-noop-fn@3.4.6",
+      "name": "ent-noop-fn",
+      "version": "3.4.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-bundler@4.1.0",
+      "name": "ent-dev-bundler",
+      "version": "4.1.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-bundler-plugin-ts@1.8.3",
+      "name": "ent-dev-bundler-plugin-ts",
+      "version": "1.8.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-test-runner@2.5.6",
+      "name": "ent-dev-test-runner",
+      "version": "2.5.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-test-assertions@3.2.0",
+      "name": "ent-dev-test-assertions",
+      "version": "3.2.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-linter@4.9.3",
+      "name": "ent-dev-linter",
+      "version": "4.9.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-linter-rules@1.6.6",
+      "name": "ent-dev-linter-rules",
+      "version": "1.6.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-formatter@2.3.0",
+      "name": "ent-dev-formatter",
+      "version": "2.3.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-type-checker@3.0.3",
+      "name": "ent-dev-type-checker",
+      "version": "3.0.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-mock-server@4.7.6",
+      "name": "ent-dev-mock-server",
+      "version": "4.7.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-dev-coverage-reporter@1.4.0",
+      "name": "ent-dev-coverage-reporter",
+      "version": "1.4.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-plugin-sso-saml@2.1.3",
+      "name": "ent-plugin-sso-saml",
+      "version": "2.1.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-plugin-geo-ip@3.8.6",
+      "name": "ent-plugin-geo-ip",
+      "version": "3.8.6",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-plugin-legacy-importer@4.5.0",
+      "name": "ent-plugin-legacy-importer",
+      "version": "4.5.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:ent-plugin-ocr-engine@1.2.3",
+      "name": "ent-plugin-ocr-engine",
+      "version": "1.2.3",
+      "ecosystem": "npm",
+      "kind": "package"
+    }
+  ],
+  "edges": [
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-ui-shell@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-api-gateway@2.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-auth-service@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-billing-service@4.1.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-inventory-service@1.8.3",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-reporting-service@2.5.6",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-notification-service@3.2.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-search-service@4.9.3",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-admin-console@1.6.6",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-http-server@1.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-ui-shell@1.0.0",
+      "to": "npm:ent-serializer@3.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-ui-shell@1.0.0",
+      "to": "npm:ent-db-driver@2.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-ui-shell@1.0.0",
+      "to": "npm:ent-session-manager@2.3.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-api-gateway@2.7.3",
+      "to": "npm:ent-pdf-writer@1.0.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-api-gateway@2.7.3",
+      "to": "npm:ent-db-driver@2.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-api-gateway@2.7.3",
+      "to": "npm:ent-file-storage@4.3.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-api-gateway@2.7.3",
+      "to": "npm:ent-sms-dispatcher@4.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-auth-service@3.4.6",
+      "to": "npm:ent-payment-processor@3.0.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-auth-service@3.4.6",
+      "to": "npm:ent-session-manager@2.3.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-auth-service@3.4.6",
+      "to": "npm:ent-audit-trail@3.6.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-billing-service@4.1.0",
+      "to": "npm:ent-permission-engine@2.9.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-billing-service@4.1.0",
+      "to": "npm:ent-pricing-engine@4.3.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-billing-service@4.1.0",
+      "to": "npm:ent-sms-dispatcher@4.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-billing-service@4.1.0",
+      "to": "npm:ent-pdf-writer@1.0.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-inventory-service@1.8.3",
+      "to": "npm:ent-orm-core@3.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-inventory-service@1.8.3",
+      "to": "npm:ent-session-manager@2.3.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-inventory-service@1.8.3",
+      "to": "npm:ent-report-builder@2.1.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-reporting-service@2.5.6",
+      "to": "npm:ent-payment-processor@3.0.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-reporting-service@2.5.6",
+      "to": "npm:ent-tax-calculator@1.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-notification-service@3.2.0",
+      "to": "npm:ent-crypto-kit@4.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-notification-service@3.2.0",
+      "to": "npm:ent-feature-flags@4.5.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-notification-service@3.2.0",
+      "to": "npm:ent-catalog-sync@1.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-search-service@4.9.3",
+      "to": "npm:ent-rate-limiter@2.9.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-search-service@4.9.3",
+      "to": "npm:ent-crypto-kit@4.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-admin-console@1.6.6",
+      "to": "npm:ent-order-engine@4.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-admin-console@1.6.6",
+      "to": "npm:ent-db-driver@2.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-admin-console@1.6.6",
+      "to": "npm:ent-retry-policy@1.2.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-admin-console@1.6.6",
+      "to": "npm:ent-catalog-sync@1.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-session-manager@2.3.0",
+      "to": "npm:ent-scheduler@3.6.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-session-manager@2.3.0",
+      "to": "npm:ent-collection-utils@4.9.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-session-manager@2.3.0",
+      "to": "npm:ent-queue-client@1.6.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-payment-processor@3.0.3",
+      "to": "npm:ent-collection-utils@4.9.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-payment-processor@3.0.3",
+      "to": "npm:ent-serializer@3.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-order-engine@4.7.6",
+      "to": "npm:ent-date-utils@2.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-order-engine@4.7.6",
+      "to": "npm:ent-feature-flags@4.5.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-catalog-sync@1.4.0",
+      "to": "npm:ent-event-bus@3.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-catalog-sync@1.4.0",
+      "to": "npm:ent-db-driver@2.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-report-builder@2.1.3",
+      "to": "npm:ent-rate-limiter@2.9.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-report-builder@2.1.3",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-report-builder@2.1.3",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-report-builder@2.1.3",
+      "to": "npm:ent-retry-policy@1.2.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-email-dispatcher@3.8.6",
+      "to": "npm:ent-async-utils@4.7.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-email-dispatcher@3.8.6",
+      "to": "npm:ent-crypto-kit@4.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-sms-dispatcher@4.5.0",
+      "to": "npm:ent-async-utils@4.7.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-sms-dispatcher@4.5.0",
+      "to": "npm:ent-buffer-utils@1.4.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-index-writer@1.2.3",
+      "to": "npm:ent-http-server@1.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-index-writer@1.2.3",
+      "to": "npm:ent-id-generator@1.8.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-index-writer@1.2.3",
+      "to": "npm:ent-pdf-writer@1.0.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-index-writer@1.2.3",
+      "to": "npm:ent-feature-flags@4.5.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-permission-engine@2.9.6",
+      "to": "npm:ent-validation-core@2.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-permission-engine@2.9.6",
+      "to": "npm:ent-metrics-core@2.1.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-audit-trail@3.6.0",
+      "to": "npm:ent-i18n-core@1.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-audit-trail@3.6.0",
+      "to": "npm:ent-json-schema@2.3.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pricing-engine@4.3.3",
+      "to": "npm:ent-cache-client@4.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pricing-engine@4.3.3",
+      "to": "npm:ent-file-storage@4.3.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pricing-engine@4.3.3",
+      "to": "npm:ent-retry-policy@1.2.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tax-calculator@1.0.6",
+      "to": "npm:ent-scheduler@3.6.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tax-calculator@1.0.6",
+      "to": "npm:ent-date-utils@2.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-stock-tracker@2.7.0",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-stock-tracker@2.7.0",
+      "to": "npm:ent-orm-core@3.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-stock-tracker@2.7.0",
+      "to": "npm:ent-event-bus@3.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-template-renderer@3.4.3",
+      "to": "npm:ent-error-types@4.1.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-template-renderer@3.4.3",
+      "to": "npm:ent-env-detect@1.6.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-client@4.1.6",
+      "to": "npm:ent-event-bus@3.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-client@4.1.6",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-client@4.1.6",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-server@1.8.0",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-server@1.8.0",
+      "to": "npm:ent-env-detect@1.6.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-db-driver@2.5.3",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-db-driver@2.5.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-db-driver@2.5.3",
+      "to": "npm:ent-collection-utils@4.9.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-orm-core@3.2.6",
+      "to": "npm:ent-event-bus@3.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-orm-core@3.2.6",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-orm-core@3.2.6",
+      "to": "npm:ent-collection-utils@4.9.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-orm-core@3.2.6",
+      "to": "npm:ent-tz-data@3.6.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-cache-client@4.9.0",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-cache-client@4.9.0",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-queue-client@1.6.3",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-queue-client@1.6.3",
+      "to": "npm:ent-error-types@4.1.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-event-bus@3.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-env-detect@1.6.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-deep-freeze@2.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-serializer@3.0.0",
+      "to": "npm:ent-tz-data@3.6.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-serializer@3.0.0",
+      "to": "npm:ent-deep-freeze@2.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-serializer@3.0.0",
+      "to": "npm:ent-semver-lite@1.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-crypto-kit@4.7.3",
+      "to": "npm:ent-env-detect@1.6.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-crypto-kit@4.7.3",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-crypto-kit@4.7.3",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-i18n-core@1.4.6",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-i18n-core@1.4.6",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-metrics-core@2.1.0",
+      "to": "npm:ent-async-utils@4.7.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-metrics-core@2.1.0",
+      "to": "npm:ent-semver-lite@1.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-metrics-core@2.1.0",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tracing-core@3.8.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tracing-core@3.8.3",
+      "to": "npm:ent-date-utils@2.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tracing-core@3.8.3",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-feature-flags@4.5.6",
+      "to": "npm:ent-date-utils@2.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-feature-flags@4.5.6",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-retry-policy@1.2.0",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-retry-policy@1.2.0",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-rate-limiter@2.9.3",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-rate-limiter@2.9.3",
+      "to": "npm:ent-id-generator@1.8.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-scheduler@3.6.6",
+      "to": "npm:ent-date-utils@2.5.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-scheduler@3.6.6",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-scheduler@3.6.6",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-file-storage@4.3.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-file-storage@4.3.0",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-file-storage@4.3.0",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-logger@2.7.6",
+      "to": "npm:ent-tz-data@3.6.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-logger@2.7.6",
+      "to": "npm:ent-semver-lite@1.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-logger@2.7.6",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-config-loader@3.4.0",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-config-loader@3.4.0",
+      "to": "npm:ent-semver-lite@1.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-config-loader@3.4.0",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-error-types@4.1.3",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-error-types@4.1.3",
+      "to": "npm:ent-deep-freeze@2.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-id-generator@1.8.6",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-id-generator@1.8.6",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-id-generator@1.8.6",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-date-utils@2.5.0",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-date-utils@2.5.0",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-string-utils@3.2.3",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-string-utils@3.2.3",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-collection-utils@4.9.6",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-collection-utils@4.9.6",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-collection-utils@4.9.6",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-env-detect@1.6.0",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-env-detect@1.6.0",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-env-detect@1.6.0",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-json-schema@2.3.3",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-json-schema@2.3.3",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-json-schema@2.3.3",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-event-bus@3.0.6",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-event-bus@3.0.6",
+      "to": "npm:ent-noop-fn@3.4.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-async-utils@4.7.0",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-async-utils@4.7.0",
+      "to": "npm:ent-uuid-core@4.5.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-buffer-utils@1.4.3",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-buffer-utils@1.4.3",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-buffer-utils@1.4.3",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-session-manager@2.3.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-payment-processor@3.0.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-order-engine@4.7.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-catalog-sync@1.4.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-report-builder@2.1.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-email-dispatcher@3.8.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-sms-dispatcher@4.5.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-index-writer@1.2.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-permission-engine@2.9.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-audit-trail@3.6.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pricing-engine@4.3.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tax-calculator@1.0.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-stock-tracker@2.7.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-template-renderer@3.4.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-client@4.1.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-server@1.8.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-orm-core@3.2.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-cache-client@4.9.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-queue-client@1.6.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-serializer@3.0.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-crypto-kit@4.7.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-i18n-core@1.4.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-metrics-core@2.1.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-feature-flags@4.5.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-retry-policy@1.2.0",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-rate-limiter@2.9.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-scheduler@3.6.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-client@4.1.6",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-http-server@1.8.0",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-db-driver@2.5.3",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-orm-core@3.2.6",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-cache-client@4.9.0",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-queue-client@1.6.3",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-serializer@3.0.0",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-crypto-kit@4.7.3",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-i18n-core@1.4.6",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-metrics-core@2.1.0",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tracing-core@3.8.3",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-feature-flags@4.5.6",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-retry-policy@1.2.0",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-rate-limiter@2.9.3",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-config-loader@3.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-ui-shell@1.0.0",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-api-gateway@2.7.3",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-auth-service@3.4.6",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-billing-service@4.1.0",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-inventory-service@1.8.3",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-reporting-service@2.5.6",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-order-engine@4.7.6",
+      "to": "npm:ent-pricing-engine@4.3.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-pricing-engine@4.3.3",
+      "to": "npm:ent-tax-calculator@1.0.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-tax-calculator@1.0.6",
+      "to": "npm:ent-validation-core@2.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-validation-core@2.3.6",
+      "to": "npm:ent-json-schema@2.3.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-json-schema@2.3.3",
+      "to": "npm:ent-string-utils@3.2.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-string-utils@3.2.3",
+      "to": "npm:ent-buffer-utils@1.4.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-buffer-utils@1.4.3",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-async-utils@4.7.0",
+      "to": "npm:ent-utf8-codec@2.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-async-utils@4.7.0",
+      "to": "npm:ent-base64-codec@3.8.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-error-types@4.1.3",
+      "to": "npm:ent-semver-lite@1.2.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-date-utils@2.5.0",
+      "to": "npm:ent-color-lite@2.9.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-error-types@4.1.3",
+      "to": "npm:ent-tz-data@3.6.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-config-loader@3.4.0",
+      "to": "npm:ent-pad-left@4.3.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-collection-utils@4.9.6",
+      "to": "npm:ent-is-plain-object@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-string-utils@3.2.3",
+      "to": "npm:ent-deep-freeze@2.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-dev-bundler@4.1.0",
+      "type": "dev"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-dev-bundler-plugin-ts@1.8.3",
+      "type": "dev"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-dev-test-runner@2.5.6",
+      "type": "dev"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-dev-test-assertions@3.2.0",
+      "type": "dev"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-dev-linter@4.9.3",
+      "type": "dev"
+    },
+    {
+      "from": "app:enterprise-suite",
+      "to": "npm:ent-dev-linter-rules@1.6.6",
+      "type": "dev"
+    },
+    {
+      "from": "npm:ent-dev-bundler@4.1.0",
+      "to": "npm:ent-dev-bundler-plugin-ts@1.8.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-bundler@4.1.0",
+      "to": "npm:ent-dev-mock-server@4.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-test-runner@2.5.6",
+      "to": "npm:ent-dev-test-assertions@3.2.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-test-runner@2.5.6",
+      "to": "npm:ent-dev-coverage-reporter@1.4.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-linter@4.9.3",
+      "to": "npm:ent-dev-linter-rules@1.6.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-formatter@2.3.0",
+      "to": "npm:ent-dev-linter-rules@1.6.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-type-checker@3.0.3",
+      "to": "npm:ent-dev-test-assertions@3.2.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-dev-test-runner@2.5.6",
+      "to": "npm:ent-logger@2.7.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-ui-shell@1.0.0",
+      "to": "npm:ent-plugin-sso-saml@2.1.3",
+      "type": "optional"
+    },
+    {
+      "from": "npm:ent-plugin-sso-saml@2.1.3",
+      "to": "npm:ent-crypto-kit@4.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-api-gateway@2.7.3",
+      "to": "npm:ent-plugin-geo-ip@3.8.6",
+      "type": "optional"
+    },
+    {
+      "from": "npm:ent-plugin-geo-ip@3.8.6",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-auth-service@3.4.6",
+      "to": "npm:ent-plugin-legacy-importer@4.5.0",
+      "type": "optional"
+    },
+    {
+      "from": "npm:ent-plugin-legacy-importer@4.5.0",
+      "to": "npm:ent-crypto-kit@4.7.3",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-billing-service@4.1.0",
+      "to": "npm:ent-plugin-ocr-engine@1.2.3",
+      "type": "optional"
+    },
+    {
+      "from": "npm:ent-plugin-ocr-engine@1.2.3",
+      "to": "npm:ent-http-client@4.1.6",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:ent-ui-shell@1.0.0",
+      "to": "npm:ent-i18n-core@1.4.6",
+      "type": "peer"
+    },
+    {
+      "from": "npm:ent-pdf-writer@1.0.3",
+      "to": "npm:ent-buffer-utils@1.4.3",
+      "type": "build"
+    }
+  ]
+}

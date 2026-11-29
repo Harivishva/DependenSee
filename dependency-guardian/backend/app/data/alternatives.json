@@ -1,0 +1,132 @@
+{
+  "_comment": "Curated alternative-package mappings. 'verified' means the mapping has a documented migration path or compatibility layer (see 'evidence'); it is NOT a guarantee for a specific code base. api_compat: drop-in | adapter | partial | rewrite. 'builtin' alternatives are language/runtime features, not registry packages.",
+  "npm": {
+    "express": {"functionality": "HTTP server framework", "alternatives": [
+      {"name": "fastify", "api_compat": "adapter", "verified": true, "from_versions": ">=4.0.0,<6.0.0",
+       "evidence": "Fastify ships the @fastify/express plugin, which lets Express middleware and apps run inside Fastify so routes can be migrated incrementally."},
+      {"name": "koa", "api_compat": "rewrite", "verified": false, "evidence": "Different middleware model (async context object); no official Express compatibility layer."},
+      {"name": "hono", "api_compat": "rewrite", "verified": false, "evidence": "Web-standards based router; no Express compatibility layer."}]},
+    "axios": {"functionality": "HTTP client", "alternatives": [
+      {"name": "undici", "api_compat": "rewrite", "verified": false, "evidence": "Node.js's own HTTP client; different request/response API."},
+      {"name": "ky", "api_compat": "rewrite", "verified": false, "evidence": "fetch-based client with a different API surface."},
+      {"name": "got", "api_compat": "rewrite", "verified": false, "evidence": "Promise-based Node HTTP client with a different API surface."},
+      {"name": "fetch (built-in)", "builtin": true, "api_compat": "rewrite", "verified": false, "evidence": "Global fetch is available in current Node.js releases; interceptors, timeouts and error semantics differ from axios."}]},
+    "lodash": {"functionality": "General-purpose utility library", "alternatives": [
+      {"name": "lodash-es", "api_compat": "drop-in", "verified": true, "from_versions": ">=4.0.0,<5.0.0",
+       "evidence": "lodash-es is the ES-module distribution of lodash and exposes the same functions (identical version numbering)."},
+      {"name": "es-toolkit", "api_compat": "adapter", "verified": true, "from_versions": ">=4.0.0,<5.0.0",
+       "evidence": "es-toolkit provides an 'es-toolkit/compat' entry point intended as a drop-in lodash compatibility layer."},
+      {"name": "ramda", "api_compat": "rewrite", "verified": false, "evidence": "Functional, curried API; argument orders differ from lodash."}]},
+    "moment": {"functionality": "Date/time library", "alternatives": [
+      {"name": "dayjs", "api_compat": "adapter", "verified": true, "from_versions": ">=2.0.0,<3.0.0",
+       "evidence": "Day.js documents a Moment.js-compatible API for common operations (parse, format, add/subtract, diff)."},
+      {"name": "date-fns", "api_compat": "rewrite", "verified": false, "evidence": "Function-based API; no Moment compatibility layer."},
+      {"name": "luxon", "api_compat": "rewrite", "verified": false, "evidence": "Immutable DateTime API that differs from Moment."}]},
+    "request": {"functionality": "HTTP client (deprecated upstream)", "alternatives": [
+      {"name": "got", "api_compat": "rewrite", "verified": false, "evidence": "Maintained promise-based HTTP client; different API."},
+      {"name": "undici", "api_compat": "rewrite", "verified": false, "evidence": "Maintained Node.js HTTP client; different API."}]},
+    "chalk": {"functionality": "Terminal string styling", "alternatives": [
+      {"name": "picocolors", "api_compat": "partial", "verified": false, "evidence": "Covers basic colour functions only; no chained/nested builder API."},
+      {"name": "kleur", "api_compat": "partial", "verified": false, "evidence": "Chainable colours; not every chalk feature (e.g. hex/RGB helpers) exists."}]},
+    "minimist": {"functionality": "Command-line argument parser", "alternatives": [
+      {"name": "yargs-parser", "api_compat": "partial", "verified": false, "evidence": "Parses the same style of arguments with additional options; output shape is similar but not guaranteed identical."},
+      {"name": "util.parseArgs (built-in)", "builtin": true, "api_compat": "rewrite", "verified": false, "evidence": "Node.js built-in; requires declaring options and returns a different structure."}]},
+    "jest": {"functionality": "Test runner", "alternatives": [
+      {"name": "vitest", "api_compat": "adapter", "verified": true, "from_versions": ">=26.0.0",
+       "evidence": "Vitest provides a Jest-compatible API (describe/it/expect/vi.fn) and publishes a migration guide from Jest."},
+      {"name": "mocha", "api_compat": "rewrite", "verified": false, "evidence": "Needs a separate assertion and mocking library."}]},
+    "eslint": {"functionality": "JavaScript linter", "alternatives": [
+      {"name": "@biomejs/biome", "api_compat": "partial", "verified": false, "evidence": "Different rule set and configuration; offers a migration command but not rule-for-rule parity."},
+      {"name": "oxlint", "api_compat": "partial", "verified": false, "evidence": "Implements many ESLint rules; plugin ecosystem differs."}]},
+    "nodemon": {"functionality": "Process restart on file change", "alternatives": [
+      {"name": "node --watch (built-in)", "builtin": true, "api_compat": "partial", "verified": false, "evidence": "Node.js built-in watch mode; fewer configuration options than nodemon."},
+      {"name": "tsx", "api_compat": "partial", "verified": false, "evidence": "`tsx watch` restarts on change; configuration differs."}]},
+    "dotenv": {"functionality": "Environment-file loading", "alternatives": [
+      {"name": "node --env-file (built-in)", "builtin": true, "api_compat": "partial", "verified": false, "evidence": "Node.js built-in flag; no variable expansion or programmatic API."}]},
+    "morgan": {"functionality": "HTTP request logging middleware", "alternatives": [
+      {"name": "pino-http", "api_compat": "rewrite", "verified": false, "evidence": "Structured request logging middleware with a different configuration model."}]},
+    "body-parser": {"functionality": "Request body parsing middleware", "alternatives": [
+      {"name": "express.json / express.urlencoded (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=1.0.0",
+       "evidence": "Since Express 4.16 the express.json() and express.urlencoded() middleware are provided by Express itself (based on body-parser). Applies only to Express-based applications."}]},
+    "qs": {"functionality": "Query-string parsing", "alternatives": [
+      {"name": "URLSearchParams (built-in)", "builtin": true, "api_compat": "partial", "verified": false, "evidence": "Standard API; does not parse nested objects or arrays the way qs does."}]},
+    "uuid": {"functionality": "UUID generation", "alternatives": [
+      {"name": "crypto.randomUUID (built-in)", "builtin": true, "api_compat": "partial", "verified": false, "evidence": "Generates v4 UUIDs only."}]},
+    "node-fetch": {"functionality": "fetch implementation for Node.js", "alternatives": [
+      {"name": "fetch (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=2.0.0",
+       "evidence": "node-fetch implements the WHATWG fetch API, which current Node.js releases provide as a global."}]},
+    "mkdirp": {"functionality": "Recursive directory creation", "alternatives": [
+      {"name": "fs.mkdir recursive (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=0.0.0",
+       "evidence": "fs.mkdir(path, { recursive: true }) provides the same behaviour in the Node.js standard library."}]},
+    "rimraf": {"functionality": "Recursive file removal", "alternatives": [
+      {"name": "fs.rm recursive (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=0.0.0",
+       "evidence": "fs.rm(path, { recursive: true, force: true }) covers the common use in the Node.js standard library."}]},
+    "left-pad": {"functionality": "String padding", "alternatives": [
+      {"name": "String.prototype.padStart (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=0.0.0",
+       "evidence": "padStart is part of the ECMAScript standard and pads on the left."}]}
+  },
+  "pypi": {
+    "requests": {"functionality": "HTTP client", "alternatives": [
+      {"name": "httpx", "api_compat": "adapter", "verified": true, "from_versions": ">=2.0.0,<3.0.0",
+       "evidence": "HTTPX documents a broadly Requests-compatible API (get/post/Session-like Client) with a compatibility guide."},
+      {"name": "urllib3", "api_compat": "rewrite", "verified": false, "evidence": "Lower-level library (Requests is built on it); different API."},
+      {"name": "aiohttp", "api_compat": "rewrite", "verified": false, "evidence": "Async-only client with a different API."}]},
+    "flask": {"functionality": "Web framework", "alternatives": [
+      {"name": "quart", "api_compat": "adapter", "verified": true, "from_versions": ">=1.0.0,<4.0.0",
+       "evidence": "Quart is an async reimplementation of the Flask API; many Flask apps port by adding async/await."},
+      {"name": "fastapi", "api_compat": "rewrite", "verified": false, "evidence": "Different routing and validation model."}]},
+    "nose": {"functionality": "Test runner (unmaintained)", "alternatives": [
+      {"name": "pytest", "api_compat": "partial", "verified": false, "evidence": "Runs plain test functions and unittest tests; nose-specific plugins and fixtures need conversion."}]},
+    "simplejson": {"functionality": "JSON encoder/decoder", "alternatives": [
+      {"name": "json (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=1.0.0",
+       "evidence": "The standard-library json module originated from simplejson and shares its core dump/load API; extra simplejson options (e.g. use_decimal) are not available."},
+      {"name": "orjson", "api_compat": "partial", "verified": false, "evidence": "Faster, but returns bytes from dumps() and supports fewer options."}]},
+    "six": {"functionality": "Python 2/3 compatibility helpers", "alternatives": [
+      {"name": "Python 3 built-ins", "builtin": true, "api_compat": "adapter", "verified": true, "from_versions": ">=1.0.0",
+       "evidence": "On Python 3-only code bases six.* helpers map to standard built-ins (e.g. six.moves -> stdlib modules)."}]},
+    "mock": {"functionality": "Mocking library", "alternatives": [
+      {"name": "unittest.mock (built-in)", "builtin": true, "api_compat": "drop-in", "verified": true, "from_versions": ">=1.0.0",
+       "evidence": "The mock package is the rolling backport of the standard-library unittest.mock."}]},
+    "pycrypto": {"functionality": "Cryptography primitives (unmaintained)", "alternatives": [
+      {"name": "pycryptodome", "api_compat": "drop-in", "verified": true, "from_versions": ">=2.0.0",
+       "evidence": "PyCryptodome documents itself as a drop-in replacement for PyCrypto (install it in place of the original; same Crypto package name)."}]},
+    "toml": {"functionality": "TOML parser/writer", "alternatives": [
+      {"name": "tomllib (built-in)", "builtin": true, "api_compat": "partial", "verified": false, "evidence": "Read-only, Python 3.11+, binary file API; no writer."},
+      {"name": "tomli", "api_compat": "partial", "verified": false, "evidence": "Parser only (the basis of tomllib); no writer."}]},
+    "pyyaml": {"functionality": "YAML parser", "alternatives": [
+      {"name": "ruamel.yaml", "api_compat": "partial", "verified": false, "evidence": "Offers a PyYAML-like API and round-trip support; defaults differ."}]},
+    "psycopg2": {"functionality": "PostgreSQL driver", "alternatives": [
+      {"name": "psycopg", "api_compat": "partial", "verified": false, "evidence": "Psycopg 3 has a documented list of differences from psycopg2; adaptation is required."}]}
+  },
+  "maven": {
+    "log4j:log4j": {"functionality": "Logging (Log4j 1.x, end of life)", "alternatives": [
+      {"name": "ch.qos.reload4j:reload4j", "api_compat": "drop-in", "verified": true, "from_versions": ">=1.2.0,<1.3.0",
+       "evidence": "reload4j is a maintained fork of Log4j 1.2.17 intended as a drop-in replacement with the same API and configuration."},
+      {"name": "org.apache.logging.log4j:log4j-1.2-api", "api_compat": "adapter", "verified": true, "from_versions": ">=1.2.0,<1.3.0",
+       "evidence": "The Log4j 2 project ships a Log4j 1.x bridge that routes the 1.x API to Log4j 2."}]},
+    "org.apache.logging.log4j:log4j-core": {"functionality": "Logging implementation", "alternatives": [
+      {"name": "ch.qos.logback:logback-classic", "api_compat": "partial", "verified": false, "evidence": "Implements SLF4J natively; configuration files must be rewritten and Log4j-specific appenders replaced."}]},
+    "junit:junit": {"functionality": "Unit-testing framework (JUnit 4)", "alternatives": [
+      {"name": "org.junit.vintage:junit-vintage-engine", "api_compat": "adapter", "verified": true, "from_versions": ">=4.0.0,<5.0.0",
+       "evidence": "JUnit Vintage runs JUnit 3/4 tests on the JUnit 5 platform without rewriting them."},
+      {"name": "org.junit.jupiter:junit-jupiter", "api_compat": "rewrite", "verified": true, "from_versions": ">=4.0.0,<5.0.0",
+       "evidence": "JUnit 5 documents a migration guide from JUnit 4 (annotation and assertion changes)."}]},
+    "com.google.code.gson:gson": {"functionality": "JSON serialisation", "alternatives": [
+      {"name": "com.fasterxml.jackson.core:jackson-databind", "api_compat": "rewrite", "verified": false, "evidence": "Different annotations and ObjectMapper API."}]},
+    "org.apache.httpcomponents:httpclient": {"functionality": "HTTP client (4.x)", "alternatives": [
+      {"name": "org.apache.httpcomponents.client5:httpclient5", "api_compat": "partial", "verified": false, "evidence": "5.x uses new package names and APIs; migration guide exists upstream."},
+      {"name": "com.squareup.okhttp3:okhttp", "api_compat": "rewrite", "verified": false, "evidence": "Different API."}]},
+    "commons-logging:commons-logging": {"functionality": "Logging facade", "alternatives": [
+      {"name": "org.slf4j:jcl-over-slf4j", "api_compat": "drop-in", "verified": true, "from_versions": ">=1.0.0",
+       "evidence": "SLF4J provides jcl-over-slf4j, a bridge that implements the commons-logging API on top of SLF4J."}]},
+    "javax.servlet:javax.servlet-api": {"functionality": "Servlet API (Java EE namespace)", "alternatives": [
+      {"name": "jakarta.servlet:jakarta.servlet-api", "api_compat": "rewrite", "verified": true, "from_versions": ">=3.0.0,<5.0.0",
+       "evidence": "Jakarta EE 9+ renamed javax.servlet to jakarta.servlet; migration is a package rename plus a container supporting Jakarta."}]},
+    "commons-collections:commons-collections": {"functionality": "Collection utilities", "alternatives": [
+      {"name": "org.apache.commons:commons-collections4", "api_compat": "adapter", "verified": true, "from_versions": ">=3.0.0,<4.0.0",
+       "evidence": "Collections 4 is the successor released under new coordinates and package (org.apache.commons.collections4); upstream documents the changes."}]},
+    "commons-lang:commons-lang": {"functionality": "Language utilities", "alternatives": [
+      {"name": "org.apache.commons:commons-lang3", "api_compat": "adapter", "verified": true, "from_versions": ">=2.0.0,<3.0.0",
+       "evidence": "Lang3 is the successor under new coordinates and package (org.apache.commons.lang3); most classes keep their names."}]}
+  }
+}

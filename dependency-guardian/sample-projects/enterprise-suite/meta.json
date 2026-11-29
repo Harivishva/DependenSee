@@ -1,0 +1,43 @@
+{
+  "key": "enterprise-suite",
+  "title": "Sample B - Enterprise application",
+  "description": "Synthetic layered application: modules, services, platform libraries, shared foundation packages, dev tooling, optional plugins and a deep dependency chain. Package names are fabricated; vulnerability scanning is disabled for synthetic data.",
+  "synthetic": true,
+  "scannable": false,
+  "files": [
+    "enterprise-suite.dg-graph.json"
+  ],
+  "scenarios": [
+    {
+      "name": "B1 - logger fails (foundation hub)",
+      "failed": [
+        "ent-logger"
+      ]
+    },
+    {
+      "name": "B2 - http-client and db-driver fail",
+      "failed": [
+        "ent-http-client",
+        "ent-db-driver"
+      ]
+    },
+    {
+      "name": "B3 - deep leaf utf8-codec fails",
+      "failed": [
+        "ent-utf8-codec"
+      ]
+    },
+    {
+      "name": "B4 - test-runner fails (dev only)",
+      "failed": [
+        "ent-dev-test-runner"
+      ]
+    },
+    {
+      "name": "B5 - optional SSO plugin fails",
+      "failed": [
+        "ent-plugin-sso-saml"
+      ]
+    }
+  ]
+}

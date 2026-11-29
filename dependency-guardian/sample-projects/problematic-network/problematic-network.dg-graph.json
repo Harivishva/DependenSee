@@ -1,0 +1,573 @@
+{
+  "format": "dependensee-graph/1",
+  "name": "legacy-platform",
+  "synthetic": true,
+  "description": "Synthetic dependency network with deliberate structural problems.",
+  "root": "app:legacy-platform",
+  "packages": [
+    {
+      "id": "app:legacy-platform",
+      "name": "legacy-platform",
+      "version": "0.9.1",
+      "ecosystem": "npm",
+      "kind": "application"
+    },
+    {
+      "id": "npm:core-hub@1.0.0",
+      "name": "core-hub",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:auth-lib@1.0.0",
+      "name": "auth-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:session-lib@1.0.0",
+      "name": "session-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:token-lib@1.0.0",
+      "name": "token-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:user-model@1.0.0",
+      "name": "user-model",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:profile-model@1.0.0",
+      "name": "profile-model",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:avatar-service@1.0.0",
+      "name": "avatar-service",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:image-codec@1.0.0",
+      "name": "image-codec",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:cache-layer@1.0.0",
+      "name": "cache-layer",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:store-adapter@1.0.0",
+      "name": "store-adapter",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:sync-engine@1.0.0",
+      "name": "sync-engine",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:queue-lib@1.0.0",
+      "name": "queue-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:worker-pool@1.0.0",
+      "name": "worker-pool",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:job-runner@1.0.0",
+      "name": "job-runner",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:metrics-agent@1.0.0",
+      "name": "metrics-agent",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:log-shipper@1.0.0",
+      "name": "log-shipper",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:net-utils@1.0.0",
+      "name": "net-utils",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:tls-wrapper@1.0.0",
+      "name": "tls-wrapper",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:retry-lib@1.0.0",
+      "name": "retry-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:config-service@1.0.0",
+      "name": "config-service",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:plugin-loader@1.0.0",
+      "name": "plugin-loader",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:plugin-a@1.0.0",
+      "name": "plugin-a",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:plugin-b@1.0.0",
+      "name": "plugin-b",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:report-lib@1.0.0",
+      "name": "report-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:export-lib@1.0.0",
+      "name": "export-lib",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:legacy-xml@1.0.0",
+      "name": "legacy-xml",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:xml-parser@1.0.0",
+      "name": "xml-parser",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:string-tools@1.0.0",
+      "name": "string-tools",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:date-tools@1.0.0",
+      "name": "date-tools",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:id-tools@1.0.0",
+      "name": "id-tools",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:validator@1.0.0",
+      "name": "validator",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:schema-core@1.0.0",
+      "name": "schema-core",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:orphan-helper@1.0.0",
+      "name": "orphan-helper",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:unused-polyfill@1.0.0",
+      "name": "unused-polyfill",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    },
+    {
+      "id": "npm:stale-shim@1.0.0",
+      "name": "stale-shim",
+      "version": "1.0.0",
+      "ecosystem": "npm",
+      "kind": "package"
+    }
+  ],
+  "edges": [
+    {
+      "from": "npm:auth-lib@1.0.0",
+      "to": "npm:session-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:session-lib@1.0.0",
+      "to": "npm:token-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:token-lib@1.0.0",
+      "to": "npm:auth-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:cache-layer@1.0.0",
+      "to": "npm:store-adapter@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:store-adapter@1.0.0",
+      "to": "npm:sync-engine@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:sync-engine@1.0.0",
+      "to": "npm:queue-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:queue-lib@1.0.0",
+      "to": "npm:cache-layer@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:plugin-loader@1.0.0",
+      "to": "npm:plugin-a@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:plugin-a@1.0.0",
+      "to": "npm:plugin-b@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:plugin-b@1.0.0",
+      "to": "npm:plugin-loader@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:auth-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:user-model@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:worker-pool@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:plugin-loader@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:report-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:config-service@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:metrics-agent@1.0.0",
+      "type": "optional"
+    },
+    {
+      "from": "app:legacy-platform",
+      "to": "npm:validator@1.0.0",
+      "type": "dev"
+    },
+    {
+      "from": "npm:auth-lib@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:session-lib@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:user-model@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:profile-model@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:cache-layer@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:store-adapter@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:worker-pool@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:job-runner@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:metrics-agent@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:log-shipper@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:net-utils@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:config-service@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:plugin-loader@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:report-lib@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:export-lib@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:sync-engine@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:queue-lib@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:xml-parser@1.0.0",
+      "to": "npm:core-hub@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:core-hub@1.0.0",
+      "to": "npm:string-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:core-hub@1.0.0",
+      "to": "npm:id-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:core-hub@1.0.0",
+      "to": "npm:date-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:user-model@1.0.0",
+      "to": "npm:profile-model@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:user-model@1.0.0",
+      "to": "npm:avatar-service@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:profile-model@1.0.0",
+      "to": "npm:image-codec@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:avatar-service@1.0.0",
+      "to": "npm:image-codec@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:worker-pool@1.0.0",
+      "to": "npm:job-runner@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:worker-pool@1.0.0",
+      "to": "npm:queue-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:job-runner@1.0.0",
+      "to": "npm:retry-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:queue-lib@1.0.0",
+      "to": "npm:retry-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:retry-lib@1.0.0",
+      "to": "npm:net-utils@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:net-utils@1.0.0",
+      "to": "npm:tls-wrapper@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:report-lib@1.0.0",
+      "to": "npm:export-lib@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:report-lib@1.0.0",
+      "to": "npm:legacy-xml@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:export-lib@1.0.0",
+      "to": "npm:xml-parser@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:legacy-xml@1.0.0",
+      "to": "npm:xml-parser@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:xml-parser@1.0.0",
+      "to": "npm:string-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:config-service@1.0.0",
+      "to": "npm:schema-core@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:schema-core@1.0.0",
+      "to": "npm:validator@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:validator@1.0.0",
+      "to": "npm:string-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:metrics-agent@1.0.0",
+      "to": "npm:log-shipper@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:log-shipper@1.0.0",
+      "to": "npm:net-utils@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:token-lib@1.0.0",
+      "to": "npm:id-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:session-lib@1.0.0",
+      "to": "npm:date-tools@1.0.0",
+      "type": "runtime"
+    },
+    {
+      "from": "npm:plugin-a@1.0.0",
+      "to": "npm:validator@1.0.0",
+      "type": "peer"
+    }
+  ]
+}

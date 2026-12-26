@@ -1,89 +1,107 @@
 # DependenSee
 
-**Understand your dependencies. Predict failures. Protect your software.**
+**See what breaks before it breaks.**
 
-DependenSee is a software dependency intelligence, failure-simulation, and recovery-analysis platform built as an advanced Data Structures & Algorithms (DSA) course project.
+DependenSee turns a project's dependency files into a graph, then lets you fail any package and watch the effect spread to everything that relies on it.
 
-It imports real software dependency manifests, constructs a directed dependency graph using a **from-scratch DSA engine**, and enables users to simulate package failures to analyze cascading impacts across software ecosystems.
+**[Open the live demo](https://dependensee.onrender.com/)** (free hosting, so the first load can take up to a minute)
 
-## Features
+![The failure simulator: bytes fails, and the failure reaches body-parser, express and the application](docs/images/simulator.webp)
 
-- **What-If Failure Simulator:** Simulate the failure of one or multiple packages, visualize failure propagation hop by hop on an interactive graph canvas, inspect causal paths, compare scenarios, and save or duplicate simulations.
-- **Dependency Explorer:** Explore dependency graphs using hierarchical, force-directed, circular, and depth-based layouts, with ecosystem and type filters and a node inspector.
-- **Cycle Detection:** Detect cycles using DFS back-edge paths, Tarjan's Strongly Connected Components (SCC) algorithm, and bounded cycle enumeration.
-- **Criticality Analysis:** Evaluate dependency criticality using transparent and configurable scoring.
-- **Recovery Analysis:** Explore curated, evidence-backed alternative packages.
-- **Vulnerability Intelligence:** Integrate vulnerability information from OSV.dev with offline-aware functionality.
-- **Scenario Comparison:** Compare different failure scenarios and their impacts.
-- **Reports:** Generate PDF and JSON reports.
-- **Algorithm Laboratory:** Explore and inspect the algorithms powering the platform.
+It began as a Data Structures and Algorithms course project, so the engine is written from scratch: every stack, heap, hash table and graph algorithm it uses is in [`backend/app/algorithms`](dependency-guardian/backend/app/algorithms), with no graph library underneath.
 
-Every number displayed is computed by the backend from the stored dependency graph. Nothing is fabricated, uploaded project code is never executed, and project files are never installed or modified.
+## What it does
 
-## Technology Stack
+- **Simulates failures.** Fail one package or several, replay the spread hop by hop, see the path that caused each effect, and compare saved scenarios.
+- **Explores the graph.** Four layouts, filters by ecosystem and dependency type, and details for every package.
+- **Finds weak points.** Dependency cycles, critical packages and single points of failure, with a scoring method you can read and change.
+- **Checks for known vulnerabilities.** Looks up exact versions on [OSV.dev](https://osv.dev), and keeps working from stored results when offline.
+- **Suggests alternatives.** A small curated list with evidence. If a package isn't in it, the app says so.
+- **Exports reports** as PDF or JSON.
+- **Shows its work.** The Algorithm Laboratory runs the data structures and algorithms on their own.
 
-| Layer | Technologies |
+It reads `package.json`, `package-lock.json`, `requirements.txt`, `pyproject.toml`, `poetry.lock`, `pom.xml` and Gradle build files, one at a time or in a ZIP. Uploaded code is never run or installed.
+
+## Run it yourself
+
+You need Python 3.11 or newer and Node.js 20 or newer.
+
+```bash
+git clone https://github.com/Harivishva/DependenSee.git
+cd DependenSee/dependency-guardian
+python scripts/setup.py
+python scripts/run.py
+```
+
+Then open http://127.0.0.1:8472 and load a sample project. The [installation guide](dependency-guardian/docs/INSTALLATION.md) covers manual setup, configuration and troubleshooting.
+
+## How it works
+
+```mermaid
+flowchart LR
+  F["Dependency files"] --> P["Parsers"]
+  P --> G["Directed graph<br>A → B means A needs B"]
+  G --> D[("SQLite")]
+  G --> S["Failure simulator<br>reverse breadth-first search"]
+  G --> N["Analyzers<br>cycles, criticality, recovery"]
+  O["OSV.dev"] --> N
+  S --> R["REST API, FastAPI"]
+  N --> R
+  R --> U["React interface<br>Cytoscape.js canvas"]
+```
+
+A failure travels backwards along the arrows, from a package to whatever needs it, in O(V + E) time. Each affected package is then sorted by how sure the effect is: runtime and build dependencies count as affected, while development, peer and optional ones are marked as only possibly affected.
+
+| Area | Written from scratch |
 |---|---|
-| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS 4, Cytoscape.js (rendering and layout), Zustand, TanStack Query, Recharts, Framer Motion, Lucide |
-| **Backend** | Python, FastAPI, Pydantic v2, SQLAlchemy 2, Alembic, httpx, defusedxml, ReportLab |
-| **Database** | SQLite locally; portable schema types with PostgreSQL compatibility |
-| **Vulnerability Intelligence** | OSV.dev |
-| **Recovery Intelligence** | Curated local dataset |
-| **Testing** | Pytest, Vitest, React Testing Library, Playwright |
+| **Structures** | Stack, queue, linked list, hash table, heap, binary search tree, graph |
+| **Traversal and paths** | BFS, DFS, topological sort, Dijkstra |
+| **Structure of the graph** | Cycle detection, Tarjan and Kosaraju components, articulation points, Kruskal and Prim spanning trees |
+| **Sorting and searching** | Insertion, merge, quick and heap sort; linear and binary search |
 
-## Architecture
+## Stack
 
-### Custom DSA Engine
+| Layer | Tools |
+|---|---|
+| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS 4, Cytoscape.js (drawing and layout only), Zustand, TanStack Query, Recharts |
+| **Backend** | Python, FastAPI, Pydantic, SQLAlchemy, Alembic, ReportLab |
+| **Data** | SQLite, with a schema that also suits PostgreSQL |
+| **Tests** | Pytest, Vitest, React Testing Library, Playwright |
 
-DependenSee uses a from-scratch Data Structures & Algorithms engine for graph construction, processing, analysis and failure simulation.
-
-The engine includes implementations of:
-
-- Stack
-- Queue
-- Linked List
-- Hash Table
-- Heap
-- Binary Search Tree
-- Sorting algorithms
-- Searching algorithms
-- Graph data structures
-- Breadth-First Search (BFS)
-- Depth-First Search (DFS)
-- Cycle detection and Strongly Connected Components (SCC)
-- Topological sorting
-- Dijkstra's algorithm
-- Minimum Spanning Tree (MST)
-- Articulation point detection
-
-### Project Structure
+## Project layout
 
 ```text
-DependenSee/
-├── backend/
-│   └── app/
-│       ├── algorithms/    Custom DSA engine
-│       ├── parsers/      Manifest and project parsers
-│       ├── simulators/   Failure propagation
-│       ├── analyzers/    Graph analysis and intelligence
-│       ├── services/     Application services
-│       ├── database/     Database models and sessions
-│       ├── alembic/      Database migrations
-│       ├── api/          REST API routes
-│       ├── schemas/      Pydantic schemas
-│       └── core/         Configuration and errors
-├── frontend/
-│   └── src/
-│       ├── pages/
-│       ├── features/
-│       │   └── graph/
-│       ├── components/
-│       ├── hooks/
-│       ├── services/
-│       ├── stores/
-│       ├── types/
-│       └── utils/
-├── sample-projects/      Deterministic sample projects
-├── docs/                 Project documentation
-├── scripts/              Setup, execution, testing and sample generation
-└── render.yaml            Deployment configuration
+dependency-guardian/
+├── backend/app/
+│   ├── algorithms/   the hand-written structures and algorithms
+│   ├── parsers/      one parser per dependency file format
+│   ├── simulators/   how a failure spreads
+│   ├── analyzers/    cycles, criticality, recovery, statistics
+│   ├── services/     vulnerability lookup, reports, samples
+│   └── api/          REST routes
+├── frontend/src/     pages, graph canvas, components
+├── sample-projects/  three projects to try
+├── docs/
+└── scripts/          setup, run and test
+```
+
+## Tests
+
+```bash
+python scripts/setup.py --dev
+python scripts/test_all.py --skip-e2e
+```
+
+This runs the backend and frontend suites. No test needs a network connection. Browser tests need `python scripts/setup.py --e2e` first.
+
+## Limits
+
+- The result is structural. "Affected" means a package depends on one that failed, not that your app will certainly crash.
+- Without a lockfile, only the dependencies you declared are known. The app doesn't guess the rest.
+- Criticality is a relative score, not a probability.
+
+The [full list of limits](dependency-guardian/docs/LIMITATIONS.md) explains each one.
+
+## Documentation
+
+[Architecture](dependency-guardian/docs/ARCHITECTURE.md) · [API](dependency-guardian/docs/API.md) · [Database](dependency-guardian/docs/DATABASE.md) · [Metrics](dependency-guardian/docs/METRICS.md) · [Algorithm complexity](dependency-guardian/docs/ALGORITHM_COMPLEXITY.md) · [Testing](dependency-guardian/docs/TESTING.md) · [Demo guide](dependency-guardian/docs/DEMO_GUIDE.md)
